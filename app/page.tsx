@@ -1,13 +1,12 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/hero-section"
-import { HomeCoreServices } from "@/components/home-core-services"
-import { TestimonialsSection } from "@/components/testimonials-section"
+import { HomeMarketAndSell } from "@/components/home-market-and-sell"
 import { AreasWeCover } from "@/components/areas-we-cover"
 import { ContactSection } from "@/components/contact-section"
 
-const title = "Mobile Car Inspection Service | Epping Car Buyer"
+const title = "Market & Sell Your Car | Epping Car Buyer"
 const description =
-  "Book an independent pre-purchase car inspection from £249.99, or let us market and sell your car for you with our managed Market & Sell service."
+  "We market and sell your car for you, aiming closer to retail value than a trade sale. No upfront cost, no sale, no fee. Covering Essex, Herts and London."
 
 export const metadata: Metadata = {
   title,
@@ -24,8 +23,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen">
       <HeroSection />
-      <HomeCoreServices />
-      <TestimonialsSection />
+      <HomeMarketAndSell />
       <AreasWeCover />
       <ContactSection />
     </div>

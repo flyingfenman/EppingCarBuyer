@@ -14,15 +14,6 @@ export function Footer() {
             <Link href="/market-and-sell" className="inline-flex min-h-11 items-center text-sm hover:underline">
               Market &amp; Sell
             </Link>
-            <Link href="/vehicle-inspections" className="inline-flex min-h-11 items-center text-sm hover:underline">
-              Vehicle Inspections
-            </Link>
-            <Link href="/inspection-notes" className="inline-flex min-h-11 items-center text-sm hover:underline">
-              Inspection Notes
-            </Link>
-            <Link href="/ev-battery-health-check" className="inline-flex min-h-11 items-center text-sm hover:underline">
-              EV &amp; Hybrid Battery Health Check
-            </Link>
             <Link href="/contact" className="inline-flex min-h-11 items-center text-sm hover:underline">
               Contact Us
             </Link>
@@ -38,7 +29,7 @@ export function Footer() {
             </Link>
           </nav>
           <p className="text-sm text-muted-foreground">
-            Independent vehicle buying, selling and pre-purchase inspection services across Essex and surrounding areas.
+            Independent vehicle buying and selling services across Essex and surrounding areas.
           </p>
           <p className="text-sm text-muted-foreground">© 2026 Epping Car Buyer. All rights reserved.</p>
         </div>

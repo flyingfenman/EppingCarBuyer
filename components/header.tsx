@@ -20,13 +20,6 @@ export function Header() {
             <Button
               asChild
               size="lg"
-              className="text-base font-semibold bg-[#0d9488] text-white hover:bg-[#0b7a70] border-2 border-[#0b7a70] shadow-md"
-            >
-              <Link href="/vehicle-inspections">Vehicle Inspections</Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
               className="text-base font-semibold bg-[#2563eb] text-white hover:bg-[#1d4ed8] border-2 border-[#1d4ed8] shadow-md"
             >
               <Link href="/market-and-sell">Market &amp; Sell</Link>
@@ -55,11 +48,6 @@ export function Header() {
 
         {isMenuOpen && (
           <nav id="mobile-menu" className="md:hidden mt-4 pb-4 space-y-2">
-            <Button asChild className="flex h-12 w-full font-semibold bg-[#0d9488] text-white hover:bg-[#0b7a70]" size="lg">
-              <Link href="/vehicle-inspections" onClick={() => setIsMenuOpen(false)}>
-                Vehicle Inspections
-              </Link>
-            </Button>
             <Button asChild className="flex h-12 w-full font-semibold bg-[#2563eb] text-white hover:bg-[#1d4ed8]" size="lg">
               <Link href="/market-and-sell" onClick={() => setIsMenuOpen(false)}>
                 Market &amp; Sell

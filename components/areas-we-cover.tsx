@@ -1,4 +1,3 @@
-import Link from "next/link"
 import { MapPin, CheckCircle } from "lucide-react"
 
 const areas = [
@@ -37,21 +36,12 @@ export function AreasWeCover() {
               Where Do We <span className="text-primary">Cover?</span>
             </h2>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              Book an in-depth pre-purchase vehicle inspection across Essex, Hertfordshire, Greater London and South Cambridgeshire.
-              We inspect the car at the private seller’s address or dealership, including EV and hybrid vehicles.
+              Our Market &amp; Sell service covers Essex, Hertfordshire, Greater London and South Cambridgeshire.
             </p>
             <p className="leading-relaxed text-muted-foreground">
-              We also cover parts of Bedfordshire and Suffolk. If the vehicle is outside the places listed,
-              send us its postcode and we’ll confirm whether we can attend before you book.
+              We also cover parts of Bedfordshire and Suffolk. If your car is outside the places listed,
+              send us its postcode and we’ll confirm whether we can help.
             </p>
-            <div className="flex flex-wrap gap-2">
-              <Link href="/vehicle-inspection-london" className="inline-flex min-h-11 items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary hover:bg-primary/10">
-                Vehicle Inspection London
-              </Link>
-              <Link href="/pre-purchase-car-inspection-essex" className="inline-flex min-h-11 items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary hover:bg-primary/10">
-                Pre Purchase Car Inspection Essex
-              </Link>
-            </div>
           </div>
           <ul className="grid gap-4 sm:grid-cols-2">
             {areas.map((area) => (

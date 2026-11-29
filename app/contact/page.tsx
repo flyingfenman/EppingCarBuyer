@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/contact-form"
 
 const title = "Contact Us — Epping Car Buyer"
 const description =
-  "Message, WhatsApp or email us about a car inspection or our Market & Sell service. Covering Essex, Herts, South Cambridgeshire and Greater London."
+  "Message, WhatsApp or email us about our Market & Sell service. Covering Essex, Herts, South Cambridgeshire and Greater London."
 
 export const metadata: Metadata = {
   title,
@@ -24,7 +24,7 @@ export default function ContactPage() {
         <div className="mb-8 text-center sm:mb-10">
           <h1 className="text-4xl font-bold sm:text-5xl">Contact Us</h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-foreground sm:text-xl">
-            A question about a car inspection or Market &amp; Sell? Send us a message below, or WhatsApp or email if you
+            A question about Market &amp; Sell? Send us a message below, or WhatsApp or email if you
             prefer.
           </p>
         </div>

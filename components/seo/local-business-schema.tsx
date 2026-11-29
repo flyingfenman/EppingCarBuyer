@@ -9,7 +9,7 @@ const localBusinessSchema = {
   email: "henry@eppingcarbuyer.com",
   image: "https://www.eppingcarbuyer.com/images/inspection-car.jpg",
   description:
-    "Independent mobile pre-purchase vehicle inspections and EV battery State of Health checks across Essex, Hertfordshire, Greater London, South Cambridgeshire and surrounding areas.",
+    "Managed Market & Sell car selling across Essex, Hertfordshire, Greater London, South Cambridgeshire and surrounding areas. No upfront cost, no sale, no fee.",
   priceRange: "££",
   address: {
     "@type": "PostalAddress",
@@ -35,83 +35,15 @@ const localBusinessSchema = {
   makesOffer: [
     {
       "@type": "Offer",
-      url: "https://www.eppingcarbuyer.com/vehicle-inspections",
+      url: "https://www.eppingcarbuyer.com/market-and-sell",
       itemOffered: {
         "@type": "Service",
-        name: "Standard Pre-Purchase Vehicle Inspection",
-        serviceType: "Pre-purchase vehicle inspection",
-        description: "In-depth 160-point mechanical and condition inspection with diagnostics, road test, history check, video review, photo evidence, same-day report and buying guidance.",
+        name: "Market & Sell",
+        serviceType: "Managed vehicle sales",
+        description: "We market and sell your car for you, aiming closer to retail value than a trade sale. No upfront cost, no sale, no fee.",
       },
-      price: "249.99",
-      priceCurrency: "GBP",
-    },
-    {
-      "@type": "Offer",
-      url: "https://www.eppingcarbuyer.com/vehicle-inspections",
-      itemOffered: {
-        "@type": "Service",
-        name: "Premium Pre-Purchase Vehicle Inspection",
-        serviceType: "Pre-purchase vehicle inspection",
-        description: "Everything in Standard, including video review, evidence and buying guidance, plus a deeper 260-point assessment, extended road test and additional vehicle and seller provenance searches subject to available records and cooperation.",
-      },
-      price: "299.99",
-      priceCurrency: "GBP",
-    },
-    {
-      "@type": "Offer",
-      url: "https://www.eppingcarbuyer.com/ev-battery-health-check",
-      itemOffered: {
-        "@type": "Service",
-        name: "EV Battery Health Check",
-        serviceType: "EV traction battery State of Health assessment",
-        description: "The CARA Approved Autel EV Battery Health Test and end-customer battery health report on their own, without a vehicle inspection, on compatible electric and plug-in hybrid vehicles.",
-      },
-      price: "149.99",
-      priceCurrency: "GBP",
-    },
-    {
-      "@type": "Offer",
-      url: "https://www.eppingcarbuyer.com/ev-battery-health-check",
-      itemOffered: {
-        "@type": "Service",
-        name: "EV Battery State of Health Report",
-        serviceType: "EV traction battery State of Health assessment",
-        description: "Optional EV battery SOH assessment using a Battery Health Check CARA Approved Autel EV Battery Health Test, with an end-customer battery health report on compatible electric and plug-in hybrid vehicles.",
-      },
-      price: "49.99",
-      priceCurrency: "GBP",
     },
   ],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Vehicle Inspection Services",
-    itemListElement: [
-      {
-        "@type": "Offer",
-        name: "Standard Pre-Purchase Vehicle Inspection",
-        price: "249.99",
-        priceCurrency: "GBP",
-      },
-      {
-        "@type": "Offer",
-        name: "Premium Pre-Purchase Vehicle Inspection",
-        price: "299.99",
-        priceCurrency: "GBP",
-      },
-      {
-        "@type": "Offer",
-        name: "EV Battery Health Check",
-        price: "149.99",
-        priceCurrency: "GBP",
-      },
-      {
-        "@type": "Offer",
-        name: "EV Battery State of Health Report Add-on",
-        price: "49.99",
-        priceCurrency: "GBP",
-      },
-    ],
-  },
 }
 
 const webSiteSchema = {
