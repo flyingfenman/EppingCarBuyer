@@ -11,6 +11,9 @@ function filterAvailable(packageKey: PackageKey, now: Date, occupied: Awaited<Re
   )
 }
 
+// This site no longer sells vehicle inspections (Henry, 29 Nov 2026), but Pro Vehicle Inspections still reads
+// ?package=all&diary=own from here to keep clear of the inspections that were already paid for on this site and on
+// Stamford Car Buyer (they share this Stripe account). So this stays until the last of those has happened.
 export async function GET(request: NextRequest) {
   try {
     const packageParam = request.nextUrl.searchParams.get("package")

@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -135,21 +134,6 @@ export function SellForMeCta() {
                     <p className="text-muted-foreground max-w-sm mx-auto">
                       Henry will be in touch shortly to discuss your car and arrange a viewing.
                     </p>
-                  </div>
-
-                  <div className="bg-muted/40 rounded-2xl p-6 border border-dashed border-border text-left max-w-sm mx-auto space-y-3">
-                    <p className="font-semibold text-foreground">Buying your next car?</p>
-                    <p className="text-sm text-muted-foreground leading-relaxed">
-                      Buy with confidence — let us carry out a detailed independent inspection before you
-                      hand over any money.
-                    </p>
-                    <Link
-                      href="/vehicle-inspections"
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
-                    >
-                      See our inspection packages
-                      <ChevronRight className="w-4 h-4" />
-                    </Link>
                   </div>
                 </div>
               ) : (

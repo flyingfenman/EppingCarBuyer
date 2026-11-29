@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from "next"
 import localFont from "next/font/local"
 import "./globals.css"
 import { LayoutWrapper } from "@/components/layout-wrapper"
-import { AwayNotice } from "@/components/away-notice"
 import { LocalBusinessSchema } from "@/components/seo/local-business-schema"
 import Script from "next/script"
 import { SiteTracking } from "@/components/tracking/site-tracking"
@@ -30,9 +29,9 @@ const charlesWright = localFont({
 })
 
 export const metadata: Metadata = {
-  title: "Epping Car Buyer | Independent Vehicle Inspections",
+  title: "Epping Car Buyer | Market & Sell",
   description:
-    "Independent pre-purchase vehicle inspections across London, Essex, Hertfordshire and surrounding areas, with diagnostics, road testing, video evidence and EV and hybrid checks.",
+    "We market and sell your car for you across Essex, Hertfordshire, London and surrounding areas. No upfront cost, no sale, no fee.",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
@@ -48,16 +47,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Epping Car Buyer",
-    title: "Epping Car Buyer | Independent Vehicle Inspections",
+    title: "Epping Car Buyer | Market & Sell",
     description:
-      "Independent pre-purchase vehicle inspections across London, Essex, Hertfordshire and surrounding areas, with diagnostics, road testing, video evidence and EV and hybrid checks.",
+      "We market and sell your car for you across Essex, Hertfordshire, London and surrounding areas. No upfront cost, no sale, no fee.",
     images: ["/images/inspection-car.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Epping Car Buyer | Independent Vehicle Inspections",
+    title: "Epping Car Buyer | Market & Sell",
     description:
-      "Independent pre-purchase vehicle inspections across London, Essex, Hertfordshire and surrounding areas, with diagnostics, road testing, video evidence and EV and hybrid checks.",
+      "We market and sell your car for you across Essex, Hertfordshire, London and surrounding areas. No upfront cost, no sale, no fee.",
     images: ["/images/inspection-car.jpg"],
   },
 }
@@ -93,7 +92,7 @@ export default function RootLayout({
           strategy="lazyOnload"
           data-cf-beacon='{"token": "495a6b145e1c4de78d8fbc2371f52080"}'
         />
-        <LayoutWrapper notice={<AwayNotice />}>{children}</LayoutWrapper>
+        <LayoutWrapper>{children}</LayoutWrapper>
       </body>
     </html>
   )
