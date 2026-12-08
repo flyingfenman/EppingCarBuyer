@@ -1,7 +1,7 @@
 import { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
-import { Car, Gauge, Calendar, MessageCircle, ArrowRight } from "lucide-react"
+import { Car, Gauge, Calendar, Mail, ArrowRight } from "lucide-react"
 import { getPublicCars } from "@/lib/cars-public"
 
 export const metadata: Metadata = {
@@ -41,17 +41,15 @@ export default async function CarsForSalePage() {
               <Car className="w-12 h-12 text-muted-foreground mx-auto" />
               <h2 className="text-2xl font-bold">Nothing on the forecourt right now</h2>
               <p className="text-muted-foreground">
-                Our stock changes fast. Check back soon, or WhatsApp us and we&apos;ll let you know as soon as
+                Our stock changes fast. Check back soon, or email us and we&apos;ll let you know as soon as
                 something matching what you want comes in.
               </p>
               <a
-                href="https://wa.me/441992367909"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 h-12 px-6 bg-[#25D366] hover:bg-[#1da851] text-white font-semibold rounded-xl transition-colors"
+                href="mailto:henry@eppingcarbuyer.com"
+                className="inline-flex items-center justify-center gap-2 h-12 px-6 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-xl transition-colors"
               >
-                <MessageCircle className="w-5 h-5" />
-                WhatsApp Us
+                <Mail className="w-5 h-5" />
+                Email Us
               </a>
             </div>
           ) : (

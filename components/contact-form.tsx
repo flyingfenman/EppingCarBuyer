@@ -2,12 +2,12 @@
 
 import { useId, useState, type FormEvent } from "react"
 import Link from "next/link"
-import { CheckCircle2, Loader2, MessageCircle, Send } from "lucide-react"
+import { CheckCircle2, Loader2, Send } from "lucide-react"
 import { parseContactDetail } from "@/lib/contact"
 import { getTrafficSource } from "@/lib/traffic-source"
 import { useNewsletterReady } from "@/lib/use-newsletter-ready"
 
-const WHATSAPP_URL = "https://wa.me/441992367909"
+const EMAIL = "henry@eppingcarbuyer.com"
 
 const inputClass =
   "block w-full rounded-xl border-2 border-border bg-white px-4 text-lg text-foreground focus:border-primary focus:outline-none focus:ring-4 focus:ring-primary/15 aria-[invalid=true]:border-red-600"
@@ -61,15 +61,6 @@ export function ContactForm({ headingLevel = "h2" }: { headingLevel?: "h2" | "h3
         <p className="mt-3 text-lg leading-relaxed text-foreground">
           Your message has been sent. Henry will get back to you soon, usually within an hour during business hours.
         </p>
-        <p className="mt-6 text-base text-muted-foreground">Need an answer faster?</p>
-        <a
-          href={WHATSAPP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-3 inline-flex h-14 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 text-lg font-bold text-white transition hover:bg-[#1da851]"
-        >
-          <MessageCircle className="h-5 w-5" aria-hidden="true" /> WhatsApp us
-        </a>
       </div>
     )
   }
@@ -162,8 +153,8 @@ export function ContactForm({ headingLevel = "h2" }: { headingLevel?: "h2" | "h3
       {status === "failed" && (
         <div role="alert" className="mt-6 rounded-xl border-2 border-red-200 bg-red-50 p-4 text-base text-red-800">
           Sorry, your message didn&apos;t send. Please try again, or{" "}
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="font-bold underline">
-            message us on WhatsApp
+          <a href={`mailto:${EMAIL}`} className="font-bold underline">
+            email {EMAIL}
           </a>{" "}
           instead.
         </div>

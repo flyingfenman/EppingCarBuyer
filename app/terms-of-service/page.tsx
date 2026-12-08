@@ -107,7 +107,7 @@ export default function TermsOfServicePage() {
                 planned the day, bought the vehicle history check and started your report
               </li>
               <li>Instead of cancelling, you can ask us to move your booking to another date or another car, subject to availability</li>
-              <li>To cancel or move a booking, message us on WhatsApp before the 48 hour cut-off. The time of your message counts</li>
+              <li>To cancel or move a booking, email us before the 48 hour cut-off. The time of your email counts</li>
               <li>If we have to cancel, we will offer you a new appointment or a full refund</li>
               <li>
                 By booking, you ask us to start preparing your inspection straight away. Your 14 day right to cancel under the
@@ -199,18 +199,13 @@ export default function TermsOfServicePage() {
                 </a>
               </li>
               <li>
-                <strong>WhatsApp:</strong>{" "}
-                <a
-                  href="https://wa.me/441992367909"
-                  className="text-primary hover:underline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Message us
+                <strong>Email:</strong>{" "}
+                <a href="mailto:henry@eppingcarbuyer.com" className="text-primary hover:underline">
+                  henry@eppingcarbuyer.com
                 </a>
               </li>
             </ul>
-            <p className="mt-4 text-sm text-muted-foreground">Last updated: October 2026</p>
+            <p className="mt-4 text-sm text-muted-foreground">Last updated: December 2026</p>
           </CardContent>
         </Card>
       </div>

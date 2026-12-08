@@ -7,7 +7,7 @@ A modern, fast, and SEO-friendly car buying website built with Next.js 15, TypeS
 - Vehicle registration lookup using DVLA API
 - Instant vehicle valuation request forms
 - Responsive design for all devices
-- Contact via phone and WhatsApp
+- Contact via the message form and email
 - Privacy policy compliance
 - Image slideshow of vehicles
 - Service area information
@@ -127,7 +127,7 @@ The site uses the Fredoka font. To change it, update the font import in `app/lay
 
 ### Contact Information
 
-Update phone numbers and WhatsApp links in:
+Update phone numbers and contact links in:
 - `components/contact-section.tsx`
 - `app/contact/page.tsx`
 

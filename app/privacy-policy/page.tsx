@@ -156,8 +156,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <p>
               The site notes how you arrived on each visit (for example from a Google advert, a search or another
-              website). It is added to bookings and enquiries you send us, and to the start of WhatsApp messages you
-              start from this site, where you can see it and delete it before sending (WhatsApp is run by Meta). We only
+              website). It is added to bookings and enquiries you send us. We only
               use it to see which of our adverts work. If you agree to analytics or advertising cookies, your browser
               also remembers it for 30 days, so we still know if you come back later to book. Saying no removes it.
             </p>
@@ -193,18 +192,13 @@ export default function PrivacyPolicyPage() {
                 </a>
               </li>
               <li>
-                <strong>WhatsApp:</strong>{" "}
-                <a
-                  href="https://wa.me/441992367909"
-                  className="text-primary hover:underline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Message us
+                <strong>Email:</strong>{" "}
+                <a href="mailto:henry@eppingcarbuyer.com" className="text-primary hover:underline">
+                  henry@eppingcarbuyer.com
                 </a>
               </li>
             </ul>
-            <p className="mt-4 text-sm text-muted-foreground">Last updated: October 2026</p>
+            <p className="mt-4 text-sm text-muted-foreground">Last updated: December 2026</p>
           </CardContent>
         </Card>
       </div>

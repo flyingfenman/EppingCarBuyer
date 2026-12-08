@@ -1,7 +1,7 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { ArrowLeft, Calendar, Gauge, MessageCircle, ShieldCheck } from "lucide-react"
+import { ArrowLeft, Calendar, Gauge, Mail, ShieldCheck } from "lucide-react"
 import { getPublicCarById } from "@/lib/cars-public"
 import { PhotoGallery } from "@/components/photo-gallery"
 
@@ -26,7 +26,8 @@ export default async function CarDetailPage({ params }: Props) {
 
   if (!car) notFound()
 
-  const whatsappMessage = encodeURIComponent(
+  const emailSubject = encodeURIComponent(`${car.year} ${car.make} ${car.model}`)
+  const emailBody = encodeURIComponent(
     `Hi, I'm interested in the ${car.year} ${car.make} ${car.model} listed for £${car.retail_price.toLocaleString()}.`
   )
 
@@ -76,13 +77,11 @@ export default async function CarDetailPage({ params }: Props) {
             )}
 
             <a
-              href={`https://wa.me/441992367909?text=${whatsappMessage}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 w-full h-14 bg-[#25D366] hover:bg-[#1da851] text-white font-semibold text-lg rounded-xl transition-colors shadow-lg"
+              href={`mailto:henry@eppingcarbuyer.com?subject=${emailSubject}&body=${emailBody}`}
+              className="inline-flex items-center justify-center gap-2 w-full h-14 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg rounded-xl transition-colors shadow-lg"
             >
-              <MessageCircle className="w-5 h-5" />
-              WhatsApp Us About This Car
+              <Mail className="w-5 h-5" />
+              Email Us About This Car
             </a>
             <p className="text-xs text-center text-muted-foreground">
               Speak to Henry directly. Real person, real local service.
