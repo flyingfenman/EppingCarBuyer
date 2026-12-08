@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
-import { CheckCircle2, ChevronRight, Loader2, MessageSquare } from "lucide-react"
+import { CheckCircle2, ChevronRight, Loader2 } from "lucide-react"
 import { scrollToAnchorWhileLoading } from "@/lib/scroll-to-anchor"
 
 type FormState = {
@@ -76,7 +76,7 @@ export function SellForMeTopVehicleForm() {
       if (!res.ok) throw new Error(data.error || "submission failed")
       setSubmitted(true)
     } catch {
-      setError("Something went wrong. Please try again or message Henry on WhatsApp.")
+      setError("Something went wrong. Please try again or email henry@eppingcarbuyer.com.")
     } finally {
       setSubmitting(false)
     }
@@ -94,14 +94,6 @@ export function SellForMeTopVehicleForm() {
           <p className="mt-3 text-sm font-semibold text-foreground">
             Remember to have the car cleaned inside and out before we arrive.
           </p>
-          <a
-            href="https://wa.me/441992367909"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline"
-          >
-            <MessageSquare className="h-4 w-4" /> Message Henry on WhatsApp
-          </a>
         </div>
       </div>
     )
@@ -244,11 +236,8 @@ export function SellForMeTopVehicleForm() {
             )}
           </Button>
 
-          <div className="flex flex-col items-center justify-between gap-2 border-t border-border pt-4 text-sm sm:flex-row">
+          <div className="border-t border-border pt-4 text-center text-sm">
             <p className="text-muted-foreground">No obligation to sell.</p>
-            <a href="https://wa.me/441992367909" target="_blank" rel="noopener noreferrer" className="-my-3 inline-flex items-center gap-2 py-3 font-bold text-primary hover:underline">
-              <MessageSquare className="h-4 w-4" /> Prefer WhatsApp?
-            </a>
           </div>
         </div>
       </form>

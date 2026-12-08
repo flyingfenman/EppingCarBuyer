@@ -94,9 +94,8 @@ export function CookieBanner() {
     return () => document.removeEventListener("keydown", onKeyDown)
   }, [view])
 
-  // While the first view is showing, the card tells the WhatsApp button, the footer and the booking bar how much room
-  // to leave below them. data-cookie-banner lets the WhatsApp button hide its message, and hide itself behind the
-  // settings panel (see whatsapp-float.tsx).
+  // While the first view is showing, the card tells the footer and the booking bar how much room to leave below
+  // them, through data-cookie-banner on the page.
   useEffect(() => {
     const card = panel.current
     if (view === "hidden" || !card) return
